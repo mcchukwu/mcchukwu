@@ -1,11 +1,11 @@
 Miracle Chukwu
 
-Trying to perceive reality accurately and transform that understanding into useful action.
+Perceive reality accurately and transform that understanding into useful action.
 
 Things:
 - 🔭 I’m currently working on
-  - [Egentop](https://github.com/mcchukwu/egentop-core)
-  - [Go Lean Auth](https://github.com/mcchukwu/goleanauth) 
+  - [fleet-tracking-backend](https://github.com/mcchukwu/fleet-tracking-backend)
+  - [abiso-login](https://github.com/mcchukwu/abiso-login) 
 - 🌱 I’m currently learning
   - Distributed systems
   - Software architecture
