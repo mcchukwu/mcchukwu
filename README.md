@@ -5,7 +5,7 @@ I aim to perceive reality accurately and transform that understanding into usefu
 **Currently**
 
 🔭 **Working on**
-- [Fleet Tracking Backend](https://github.com/mcchukwu/fleet-tracking-backend)
+- [Address Normalization and Geocoding API](https://github.com/mcchukwu/address-normalization-geocoding-api)
 
 🌱 **Learning**
 - Distributed systems
